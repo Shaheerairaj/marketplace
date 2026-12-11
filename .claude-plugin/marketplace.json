@@ -1,7 +1,20 @@
 {
   "name": "marketplace",
-  "owner": { "name": "Shaheer Airaj" },
+  "owner": {
+    "name": "Shaheer Airaj"
+  },
   "plugins": [
-    { "name": "agent-ops", "source": { "source": "github", "repo": "shaheerairaj/agent-ops" } }
+    {
+      "name": "agent-ops",
+      "source": {
+        "source": "github",
+        "repo": "shaheerairaj/agent-ops"
+      }
+    },
+    {
+      "name": "polish-ui",
+      "source": "./plugins/polish-ui",
+      "description": "Polish a bland UI into a calm, premium one with light and dark themes."
+    }
   ]
 }
